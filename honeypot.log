@@ -1,0 +1,5 @@
+2026-06-28 22:09:17,586 - INFO - Starting Python Honeypot...
+2026-06-28 22:09:17,608 - INFO - Started FTP honeypot on 0.0.0.0:2121
+2026-06-28 22:09:17,609 - INFO - Started SSH honeypot on 0.0.0.0:2222
+2026-06-28 22:09:17,610 - INFO - Started Telnet honeypot on 0.0.0.0:2323
+2026-06-28 22:09:17,611 - INFO - Started HTTP honeypot on 0.0.0.0:8080
